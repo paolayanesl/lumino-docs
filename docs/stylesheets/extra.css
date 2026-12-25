@@ -1,0 +1,35 @@
+/* Modo claro */
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #FFEFD5;        /* papaya whip de fondo */
+  --md-default-fg-color: #2B2118;        /* Texto café oscuro para leer bien */
+  --md-primary-fg-color: #B85D28;        /* Barra superior terracota cálido */
+  --md-primary-bg-color: #FFEFD5;        /* Texto de la barra en papaya whip */
+  --md-accent-fg-color: #D97724;         /* Acentos al pasar el ratón */
+  --md-code-bg-color: #F5E1C0;           /* Bloques de código crema tostado */
+}
+
+[data-md-color-scheme="default"] .md-typeset h1 {
+  color: #8C3B14;
+  border-bottom: 2px solid #D97724;
+  padding-bottom: 0.3rem;
+}
+
+/* Modo oscuro */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #1C1714;        /* Fondo oscuro cálido */
+  --md-default-fg-color: #F7EFE5;        /* Texto blanco hueso suave */
+  --md-primary-fg-color: #29211C;        /* Barra superior marrón oscuro */
+  --md-primary-bg-color: #FFEFD5;        /* Texto de la barra en papaya whip */
+  --md-accent-fg-color: #FFEFD5;         /* Enlaces y selección en papaya whip */
+  --md-code-bg-color: #261F1B;           /* Bloques de código */
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2 {
+  color: #FFEFD5;                        /* Títulos en papaya whip */
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  border-bottom: 2px solid #D97724;
+  padding-bottom: 0.3rem;
+}
